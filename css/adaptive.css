@@ -16,6 +16,10 @@
 
 sub, sup {font-size:80%}
 
+.yt_block a {display:flex; align-items:center; padding:0; gap:0 10px}
+.yt_block img {width:20px}
+.yt_block span {padding:0}
+
 @media screen and (max-width:1023px) {
 
 	html {min-width:480px; height:auto !important}
@@ -81,6 +85,7 @@ sub, sup {font-size:80%}
 	.mobile-menu-open ul#nav_trailers li {float:none; margin:0; border-right:0; padding:0; background:none; text-align:left; border-top:1px solid #efefef}
 	.mobile-menu-open ul#nav_trailers li a {display:block; padding:15px 20px; color:#525763; font-size:20px; line-height:30px; text-decoration:none}
 	.mobile-menu-open .yt_block {display:block; position:relative; left:auto; top:auto; right:auto; width:auto; height:auto; order:4; padding:20px}
+    .yt_block img {width:24px}
 
 	#contact_header a {font-size:20px; line-height:30px}
 	#contact_header span {font-size:20px; line-height:30px}
