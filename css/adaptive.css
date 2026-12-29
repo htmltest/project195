@@ -248,11 +248,11 @@ sub, sup {font-size:80%}
 }
 
 .categories {max-width:726px; margin:30px 0}
-.categories a {display:block; margin:20px 0; border:1px solid #D9D9D9; border-radius:10px; text-decoration:none; transition:background 0.2s, border-color 0.2s; padding:20px}
+.categories a {display:flex; align-items:center; min-height:96px; margin:20px 0; border:1px solid #D9D9D9; border-radius:10px; text-decoration:none; transition:background 0.2s, border-color 0.2s; padding:20px}
 .categories a:hover {border-color:#FF7516; background:#FFF4DF; text-decoration:none}
 .categories-item-inner {display:table; width:100%}
 .categories-item-photo {display:table-cell; vertical-align:middle; width:240px; padding:0 40px 0 0; line-height:0; position:relative}
-.categories-item-photo img {display:block; max-width:none; width:200px; transition:opacity 0.2s}
+.categories-item-photo img {display:block; max-width:none; width:100%; max-width:200px; max-height:96px; transition:opacity 0.2s}
 .categories-item-photo img+img {position:absolute; left:0; top:50%; transform:translateY(-50%); opacity:0}
 .categories a:hover .categories-item-photo img {opacity:0}
 .categories a:hover .categories-item-photo img+img {opacity:1}
@@ -263,6 +263,7 @@ sub, sup {font-size:80%}
 
 @media screen and (max-width:1023px) {
     .categories {max-width:none; margin:20px 0}
+    .categories a {min-height:186px; align-items:flex-end}
     .categories-item-inner {display:block; width:auto}
     .categories-item-photo {display:block; width:200px; padding:15px 0}
     .categories-item-text {display:block; padding:0; border-left:none}
